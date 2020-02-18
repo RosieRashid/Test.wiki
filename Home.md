@@ -1,2 +1,16 @@
 Welcome to the Test wiki!
-test
+<br> <br> 
+## **The Role of a Business Analyst (BA)**
+
+***
+
+### Relevant Skills:
+* Ability to communicate effectively
+* Good interpersonal skills
+* Ability to negotiate effectively
+> ### Role involves:
+> 1. Engaging with the service to identify current as-is problems & create a to-be process 
+> 2. Documenting & attaining sign-off for agreed scope of work 
+> 3. Working with developers & QA to deliver an end solution
+
+ 
